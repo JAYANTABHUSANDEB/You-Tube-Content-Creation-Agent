@@ -1,6 +1,10 @@
 .env
 __pycache__/
-*.pyc
+*.py[oc]
 *.log
 .venv/
 .ipynb_checkpoints/
+build/
+dist/
+wheels/
+*.egg-info/

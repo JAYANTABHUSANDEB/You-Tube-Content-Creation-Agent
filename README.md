@@ -1,9 +1,17 @@
 # YouTube Content Creation Agent
 
-This project collects Python utilities and notebooks for Pydantic request and response models, query validation and transformation, logging, and Mem0 memory operations.
+StoryForge uses Tavily to research a topic and Gemini to generate short-form video scripts. The project includes a Streamlit interface, a Flask interface, and an MCP server.
 
-The current `main.py` runs the Mem0 example. The other utilities are available in `utilities/` and explained in the accompanying `notebooks/`.
+## Run locally
 
-## Local setup
+Use Python 3.13. Copy `.env.example` to `.env` and set `GEMINI_API_KEY` and `TAVILY_API_KEY`.
 
-Install dependencies with `python -m pip install -r requirements.txt`. Copy `.env.example` to `.env` and set `OPENAI_API_KEY` locally before running `python main.py`. The Mem0 example uses external model services.
+| Interface | Command |
+| --- | --- |
+| Streamlit | `uv run streamlit run app.py` |
+| Flask | Install `requirements.txt`, then run `python flask_app.py` |
+| MCP development | `uv run mcp dev mcp_server.py` |
+
+The [project write-up](project_draft.md) describes the workflow. The editable diagrams are in [architecture.excalidraw](architecture.excalidraw) and [demo.excalidraw](demo.excalidraw).
+
+The utility demos and notebooks cover Pydantic, query validation, logging, and Mem0. Install `requirements-utilities.txt` and set `OPENAI_API_KEY` to run the Mem0 example with `python utilities_demo.py`.
